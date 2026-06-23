@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+     <style> 
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial;
+      }
+
+      body {
+        background: #333942;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .container {
+        width: 700px;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      .form-box {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 25px;
+      }
+
+      input {
+        padding: 12px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+      }
+
+      input:focus {
+        outline: none;
+        border-color: #2a5298;
+      }
+
+      button {
+        padding: 12px;
+        border: none;
+        background: #4169ae;
+        color: white;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #1e3c72;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        padding: 12px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+      }
+
+      th {
+        background: #2a5298;
+        color: white;
+      }
+
+    </style> 
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>📚 Add Book List</h1>
+
+      <div class="form-box">
+        <input type="text" placeholder="Book Title" id="title" />
+
+        <input type="text" placeholder="Author Name" id="author" />
+
+        <input type="text" placeholder="ISBN Number" id="isbn" />
+
+        <button>Add Book</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>ISBN</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+      </table>
+    </div>
+  </body>
+  <script src="main.js"></script>
+</html>
+
+
+
+
+<!-- const handleReset = () => {
+  setCount(0);
+};
+
+<button onclick={handleReset}>
+  reset
+</button> -->
+
+
+
+<!-- import { useState } from "react";
+import ReactDOM from "react-dom/client";
+
+function App() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      
+      {/* Counter Display */}
+      <h1>{count}</h1>
+
+      {/* Buttons */}
+      <button onClick={() => setCount(count + 1)}>Increment ➕</button>
+      <button onClick={() => setCount(count - 1)} style={{ margin: "10px" }}>
+        Decrement ➖
+      </button>
+      <button onClick={() => setCount(0)}>Reset 🔄</button>
+
+    </div>
+  );
+}
+
+// Rendering
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<App />); -->
